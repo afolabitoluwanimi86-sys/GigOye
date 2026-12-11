@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/css/styles.css"><link rel="stylesheet" href="/css/premium.css"><title>Log in or sign up | GIGOye</title></head><body>
+<div class="auth"><aside><a class="brand" href="/"><img src="/assets/logo.svg" alt=""><span>GIGOye<small style="color:#cfe9da">Trusted Marketplace</small></span></a>
+<h1 style="font-size:2.4rem;margin-top:48px">Welcome to GIGOye</h1><p style="color:#cfe9da;max-width:36ch">Sign in to continue, or create one account to hire and sell.</p>
+<p style="color:#cfe9da;font-size:.9rem;max-width:40ch">FUOYE students and staff verify with a @fuoye.edu.ng email or matric number. Everyone else can join as a client.</p></aside>
+<main id="main"><div class="box"><div class="tabs" role="tablist"><button role="tab" data-t="login" aria-selected="true">Log in</button><button role="tab" data-t="signup" aria-selected="false">Sign up</button></div>
+<form id="login" novalidate><label for="le">Email</label><input id="le" name="email" type="email" autocomplete="email"><p class="err" id="err-email" role="alert"></p>
+<label for="lp">Password</label><div class="pw"><input id="lp" name="password" type="password" autocomplete="current-password"><button type="button">Show</button></div><p class="err" id="err-password" role="alert"></p>
+<button class="btn block" type="submit">Log in</button></form>
+<form id="signup" class="hidden" novalidate><label for="sn">Full name</label><input id="sn" name="name" type="text" autocomplete="name"><p class="err" id="err-name" role="alert"></p>
+<label for="se">Email</label><input id="se" name="email" type="email" autocomplete="email"><p class="err" id="err-email" role="alert"></p>
+<label for="sph">Phone (optional)</label><input id="sph" name="phone" type="tel" autocomplete="tel"><p class="err" id="err-phone" role="alert"></p>
+<label for="sp">Password</label><div class="pw"><input id="sp" name="password" type="password" autocomplete="new-password"><button type="button">Show</button></div><p class="err" id="err-password" role="alert"></p>
+<fieldset><legend><strong>What do you want to do?</strong></legend><label class="opt"><input type="radio" name="mode" value="buyer" checked> Hire professionals</label><label class="opt"><input type="radio" name="mode" value="seller"> Sell my skills</label><label class="opt"><input type="radio" name="mode" value="both"> Both</label></fieldset>
+<label class="opt"><input type="checkbox" name="terms"> I accept the Terms and Privacy Policy</label><p class="err" id="err-terms" role="alert"></p>
+<button class="btn block" type="submit">Create account</button></form></div></main></div>
+<script type="module" src="/js/main.js"></script></body></html>
